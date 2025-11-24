@@ -1,0 +1,1 @@
+# et713-11242025-ng-rubyonrails-prac-repo
